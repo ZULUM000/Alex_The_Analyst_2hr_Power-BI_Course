@@ -54,6 +54,9 @@ The dataset contains sales records with attributes such as:
 
 ### 💡 **Key Insights**
 
+<img width="821" height="413" alt="image" src="https://github.com/user-attachments/assets/6cc37c14-2f94-4e7d-8024-5802ad8bbeb8" />
+
+
 Here’s a summary of the findings derived from the dashboard analysis:
 
 #### 1️⃣ **Overall Performance**
